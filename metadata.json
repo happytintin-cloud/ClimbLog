@@ -1,0 +1,5 @@
+{
+  "name": "ClimbLog - 攀爬训练日志",
+  "description": "一个简洁的攀岩训练记录工具，支持抱石和难度线路统计，提供周、月、年视图分析。",
+  "requestFramePermissions": []
+}
